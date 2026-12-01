@@ -63,3 +63,6 @@ serviceAccountKey*.json
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+
+# Private hosting configuration
+/.openai/hosting.json
